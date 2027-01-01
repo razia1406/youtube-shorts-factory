@@ -64,10 +64,9 @@ def generate_image_flux(prompt, output_path, scene_idx):
     encoded = urllib.parse.quote(clean_prompt[:300])
     headers = {"User-Agent": "Mozilla/5.0"}
 
-    # اگر flux پر 402 لمٹ آئے تو خودکار turbo یا default ماڈل پر شفٹ ہو جائے گا
     models = ["flux", "turbo", ""]
 
-    for attempt in range(1, 7):
+    for attempt in range(1, 9):
         model = models[(attempt - 1) % len(models)]
         model_param = f"&model={model}" if model else ""
         seed = int(time.time()) + (scene_idx * 100) + attempt
@@ -81,14 +80,18 @@ def generate_image_flux(prompt, output_path, scene_idx):
                 with open(output_path, "wb") as f:
                     f.write(r.content)
                 print(f"Image generated for Scene {scene_idx + 1} via '{model or 'default'}' (attempt {attempt}).")
-                time.sleep(5)  # 402 لمٹ سے بچنے کے لیے 5 سیکنڈ وقفہ
+                time.sleep(8)  # 402 لمٹ سے بچنے کے لیے 8 سیکنڈ وقفہ
                 return
             print(f"Attempt {attempt} ({model or 'default'}) failed ({r.status_code}).")
         except Exception as e:
             print(f"Attempt {attempt} error: {e}")
-        time.sleep(6)
 
-    raise RuntimeError(f"Image generation failed after 6 attempts for prompt: {prompt}")
+        # ہر ناکام کوشش پر وقفہ بڑھتا جائے گا (10s, 15s, 20s...)
+        wait_time = min(10 + (attempt * 5), 30)
+        print(f"Waiting {wait_time}s before next attempt...")
+        time.sleep(wait_time)
+
+    raise RuntimeError(f"Image generation failed after 8 attempts for prompt: {prompt}")
 
 
 def generate_audio_gemini(text, output_path, work_dir):
