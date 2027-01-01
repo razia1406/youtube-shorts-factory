@@ -1,0 +1,49 @@
+{
+  "voice": "ur-PK-AsadNeural",
+  "scenes": [
+    {
+      "narration": "کیا آپ جانتے ہیں کہ زمین پر ایک ایسا بھی جانور موجود ہے جو کسی بھی حالت میں نہیں مرتا؟",
+      "imagePrompt": "Extreme close-up cinematic photorealistic image of a tiny microscopic water bear tardigrade glowing under a microscope, dark mysterious background, no text."
+    },
+    {
+      "narration": "یہ خوردبینی جاندار جسے ٹارڈیگریڈ یا واٹر بیئر کہتے ہیں، اتنا طاقتور ہے کہ اسے مارنا ناممکن ہے۔",
+      "imagePrompt": "Photorealistic macro shot of a cute tardigrade walking on a green leaf, dramatic side lighting, cinematic depth of field, no text."
+    },
+    {
+      "narration": "یہ ابلتے ہوئے پانی میں بھی زندہ رہ سکتا ہے۔",
+      "imagePrompt": "Cinematic macro photography of a tardigrade surviving inside boiling bubbling water, realistic thermal steam effect, no text."
+    },
+    {
+      "narration": "یہ یہاں تک کہ زیرِ صفر درجے حرارت میں بھی برف بن کر سو جاتا ہے۔",
+      "imagePrompt": "Photorealistic image of a microscopic tardigrade trapped inside a glowing block of crystal clear blue glacial ice, no text."
+    },
+    {
+      "narration": "جب حالات ٹھیک ہوتے ہیں تو یہ دوبارہ زندہ ہو جاتا ہے۔",
+      "imagePrompt": "Macro shot of a tardigrade waking up and moving its legs inside thawing ice crystals, cinematic lighting, no text."
+    },
+    {
+      "narration": "سائنسی تحقیق کے مطابق اسے خلاء کے شدید ویکیوم میں بھی رکھا گیا۔",
+      "imagePrompt": "Cinematic dramatic shot of a microscopic tardigrade floating in the dark cold vacuum of outer space with planet Earth in the background, no text."
+    },
+    {
+      "narration": "اور یہ خلاء کی خطرناک شعاعوں کا مقابلہ کرتے ہوئے زندہ بچ گیا۔",
+      "imagePrompt": "Photorealistic shot of cosmic radiation rays hitting a tiny glowing tardigrade in deep space, sci-fi cinematic style, no text."
+    },
+    {
+      "narration": "اس کے پاس ایسے انوکھے پروٹینز ہیں جو اس کے ڈی این اے کو تباہ ہونے سے بچاتے ہیں۔",
+      "imagePrompt": "Macro cinematic view of golden protective biological shields forming around a tardigrade's DNA strand, scientific visualization, no text."
+    },
+    {
+      "narration": "یہ زمین کے سب سے زیادہ شدید دباؤ اور تابکاری کو بھی ہنس کر برداشت کر سکتا ہے۔",
+      "imagePrompt": "Photorealistic image of a tardigrade surviving deep underwater under extreme oceanic pressure, dark abyss lighting, no text."
+    },
+    {
+      "narration": "کیا یہ جانور واقعی زمین کا ہے یا کسی دوسرے پراسرار سیارے سے آیا ہے؟",
+      "imagePrompt": "Cinematic mysterious image of a glowing tardigrade on a dark alien planet with twin moons in the sky, no text."
+    },
+    {
+      "narration": "ایسے ہی مزید حیرت انگیز حقائق جاننے کے لیے ایکسیلنس آن لائن لرنگ سکول یعنی ای او ایل ایس کو سبسکرائب کریں۔",
+      "imagePrompt": "Bright welcoming cinematic educational graphic style background with glowing science symbols and a subscribe animation prompt, no text."
+    }
+  ]
+}
